@@ -2,9 +2,9 @@
 ### Academic Project Univercity & Professional Industrial Implementation
 
 ## 1. Project Overview
-This project is a high-reliability event logging system implemented in **PEARL** (Process and Experiment Automation Real-time Language). It originated as a laboratory exercise (**Exercise 4**) at **Jade Hochschule**, focused on real-time synchronization and memory management.
+This project is a high-reliability event logging system implemented in **PEARL** (Process and Experiment Automation Real-time Language). It originated as a laboratory exercise univecity, focused on real-time synchronization and memory management.
 
-I have redesigned and enhanced this project by applying architectural logic from my **13 years of professional experience in the Control Room of the Isfahan Steel Company (ESCO)**. It simulates the real-time data flow of a Blast Furnace monitoring system where multiple sensors report critical telemetry to a centralized HMI (Human Machine Interface).
+I have redesigned and enhanced this project by applying architectural logic from my years of professional experience in the Control Room of the Isfahan Steel Company (ESCO)**. It simulates the real-time data flow of a Blast Furnace monitoring system where multiple sensors report critical telemetry to a centralized HMI (Human Machine Interface).
 
 ## 2. Bridging Theory and Industry
 In a steel plant, synchronization is a matter of safety and operational continuity. This project demonstrates the practical application of academic real-time concepts:
@@ -22,14 +22,6 @@ In a steel plant, synchronization is a matter of safety and operational continui
 The project is designed to run in the **RTOS/UH** environment.
 * **Compiler:** PEARL 90.
 * **Commands:**
-  1. Compile: `p steel_monitor.p > steel_monitor.sr`
+  1. Compile: `p steel_monitor.pq > steel_monitor.sr`
   2. Load: `load steel_monitor.sr`
   3. Execute: `START` (Activates the monitoring sequence)
-
-## 5. About the Author
-**Rasoul Nasrollahi**
-* **Professional Background:** 13 years of experience in Control Room Operations and Industrial Process Control at **Esfahan Steel Company (ESCO)**.
-* **Current Status:** Student / Work-Student in the field of Real-time Systems and Automation.
-
----
-*This repository serves as a portfolio piece to demonstrate the transition of deep industrial domain knowledge into modern real-time software engineering.*
